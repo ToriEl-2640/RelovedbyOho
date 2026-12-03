@@ -16,3 +16,16 @@
 local.properties
 .env
 debug.keystore
+
+# Secrets and signing material
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+google-services.json
+
+# Build outputs
+build/
+*.apk
+*.aab
