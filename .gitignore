@@ -16,3 +16,22 @@
 local.properties
 .env
 debug.keystore
+
+# Environment files (keep only .env.example)
+.env.*
+!.env.example
+
+# Signing keys and Firebase config (never commit)
+*.jks
+*.keystore
+*.p12
+*.pem
+my-upload-key.jks
+google-services.json
+GoogleService-Info.plist
+
+# Build output
+build/
+*.apk
+*.aab
+*.log
